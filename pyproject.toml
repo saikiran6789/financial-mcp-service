@@ -1,0 +1,13 @@
+[project]
+name = "mcp-financial-server"
+version = "0.1.0"
+description = "MCP server exposing financial data via Supabase"
+requires-python = ">=3.10"
+
+dependencies = [
+  "mcp",
+  "supabase",
+  "faker",
+  "python-dotenv",
+  "pydantic"
+]
